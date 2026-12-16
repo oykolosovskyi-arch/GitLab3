@@ -1,0 +1,51 @@
+﻿
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Інтерактивна карта автомобіля</title>
+</head>
+<body>
+
+    <h1>Інтерактивна карта автомобіля</h1>
+
+    <p>
+        Натисніть на різні частини зображення,
+        щоб дізнатися більше про автомобіль.
+    </p>
+
+    <img src="image_map.jpg"
+         alt="Зображення автомобіля з інтерактивними областями"
+         usemap="#car-map"
+         width="600">
+
+    <map name="car-map">
+
+        <area shape="rect"
+              coords="0,0,200,400"
+              href="cars.html"
+              alt="Історія автомобілів"
+              title="Історія автомобілів">
+
+        <area shape="rect"
+              coords="200,0,400,400"
+              href="brands.html"
+              alt="Автомобільні бренди"
+              title="Автомобільні бренди">
+
+        <area shape="rect"
+              coords="400,0,600,400"
+              href="electric.html"
+              alt="Електромобілі"
+              title="Електромобілі">
+
+    </map>
+
+    <p>
+        <a href="cars.html">Історія автомобілів</a> |
+        <a href="brands.html">Автомобільні бренди</a> |
+        <a href="electric.html">Електромобілі</a>
+    </p>
+
+</body>
+</html>

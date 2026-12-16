@@ -1,0 +1,81 @@
+﻿
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Фонові зображення та кольори CSS</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #eaf2f8;
+        }
+
+        h1 {
+            text-align: center;
+            color: #153e75;
+            padding: 20px;
+        }
+
+        /* Фон за допомогою назви кольору */
+        .color-background {
+            background-color: lightblue;
+            padding: 25px;
+            margin: 20px;
+        }
+
+        /* Фон за допомогою HEX-коду */
+        .hex-background {
+            background-color: #d5f5e3;
+            padding: 25px;
+            margin: 20px;
+        }
+
+        /* Фон за допомогою RGB */
+        .rgb-background {
+            background-color: rgb(245, 222, 179);
+            padding: 25px;
+            margin: 20px;
+        }
+
+        /* Фонове зображення */
+        .image-background {
+            background-image: url("image_map.jpg");
+            background-size: cover;
+            background-position: center;
+            min-height: 250px;
+            padding: 25px;
+            margin: 20px;
+            color: white;
+            text-shadow: 2px 2px 4px black;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Способи задання фону CSS</h1>
+
+    <div class="color-background">
+        <h2>Фон за назвою кольору</h2>
+        <p>Використано властивість background-color: lightblue.</p>
+    </div>
+
+    <div class="hex-background">
+        <h2>Фон за HEX-кодом</h2>
+        <p>Використано колір #d5f5e3.</p>
+    </div>
+
+    <div class="rgb-background">
+        <h2>Фон за допомогою RGB</h2>
+        <p>Використано функцію rgb(245, 222, 179).</p>
+    </div>
+
+    <div class="image-background">
+        <h2>Фонове зображення</h2>
+        <p>Для фону використано файл image_map.jpg.</p>
+    </div>
+
+</body>
+</html>

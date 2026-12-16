@@ -1,0 +1,121 @@
+﻿
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Псевдокласи та псевдоелементи CSS</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            margin: 30px;
+            color: #333;
+        }
+
+        h1 {
+            color: #153e75;
+            text-align: center;
+        }
+
+        /* Псевдоклас :hover */
+        a:hover {
+            color: red;
+            text-decoration: none;
+        }
+
+        /* Псевдоклас :first-child */
+        li:first-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Псевдоклас :nth-child */
+        li:nth-child(2) {
+            color: blue;
+        }
+
+        /* Псевдоелемент ::first-letter */
+        .description::first-letter {
+            font-size: 30px;
+            color: red;
+            font-weight: bold;
+        }
+
+        /* Псевдоелемент ::before */
+        .description::before {
+            content: "Авто: ";
+            color: #2874a6;
+            font-weight: bold;
+        }
+
+        /* Псевдоелемент ::after */
+        .description::after {
+            content: " ✓";
+            color: green;
+        }
+
+        /* Псевдоелемент ::selection */
+        p::selection {
+            background-color: yellow;
+            color: black;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #2874a6;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+            button:hover {
+                background-color: #153e75;
+            }
+    </style>
+</head>
+
+<body>
+
+    <h1>Псевдокласи та псевдоелементи CSS</h1>
+
+    <h2>1. Робота з посиланнями</h2>
+
+    <p>
+        <a href="cars.html">Перейти до історії автомобілів</a>
+    </p>
+
+    <p>
+        Наведи курсор на посилання, щоб побачити зміну кольору.
+    </p>
+
+    <h2>2. Список автомобілів</h2>
+
+    <ul>
+        <li>Toyota</li>
+        <li>BMW</li>
+        <li>Mercedes-Benz</li>
+        <li>Hyundai</li>
+    </ul>
+
+    <h2>3. Псевдоелементи тексту</h2>
+
+    <p class="description">
+        Сучасні автомобілі оснащуються інноваційними технологіями.
+    </p>
+
+    <h2>4. Кнопка з ефектом наведення</h2>
+
+    <button type="button" onclick="alert('Вітаємо у світі автомобілів!')">
+        Натисни мене
+    </button>
+
+    <h2>5. Виділення тексту</h2>
+
+    <p>
+        Спробуй виділити цей текст мишкою.
+        Колір виділення буде жовтим.
+    </p>
+
+</body>
+</html>

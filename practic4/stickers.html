@@ -1,0 +1,110 @@
+﻿
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Три колонки</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 8px;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            display: flex;
+            gap: 5px;
+            width: 100%;
+        }
+
+        .column {
+            flex: 1;
+        }
+
+        .header {
+            height: 55px;
+            border: 2px solid #385b78;
+            margin-bottom: 5px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 26px;
+            color: white;
+        }
+
+        .content {
+            height: 265px;
+            border: 2px solid #385b78;
+            text-align: center;
+            padding: 10px;
+            font-size: 26px;
+        }
+
+        .header1 {
+            background-color: #a85b19;
+        }
+
+        .header2 {
+            background-color: #789b43;
+        }
+
+        .header3 {
+            background-color: #416c9d;
+        }
+
+        .content1 {
+            background-color: #f8bd91;
+        }
+
+        .content2 {
+            background-color: #c3d5a0;
+        }
+
+        .content3 {
+            background-color: #9bb5d5;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="column">
+            <div class="header header1">
+                Id=header1
+            </div>
+
+            <div class="content content1">
+                Id=col1
+            </div>
+        </div>
+
+        <div class="column">
+            <div class="header header2">
+                Id=header2
+            </div>
+
+            <div class="content content2">
+                Id=col2
+            </div>
+        </div>
+
+        <div class="column">
+            <div class="header header3">
+                Id=header3
+            </div>
+
+            <div class="content content3">
+                Id=col3
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,129 @@
+﻿
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Форма реєстрації</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f5f9;
+            padding-top: 30px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 8px;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 16px;
+            flex: 1;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 9px;
+            box-sizing: border-box;
+            border: 1px solid #ced4da;
+            border-radius: 4px;
+        }
+
+        .check {
+            display: inline;
+        }
+
+        button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            padding: 10px 18px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+            button:hover {
+                background-color: #0056b3;
+            }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <form>
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email">Електронна пошта</label>
+                    <input type="email" id="email" placeholder="Email">
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль</label>
+                    <input type="password" id="password" placeholder="Пароль">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="address1">Адреса</label>
+                <input type="text" id="address1" placeholder="Вулиця та номер будинку">
+            </div>
+
+            <div class="form-group">
+                <label for="address2">Адреса 2</label>
+                <input type="text" id="address2" placeholder="Квартира, офіс або поверх">
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="city">Місто</label>
+                    <input type="text" id="city">
+                </div>
+
+                <div class="form-group">
+                    <label for="state">Область</label>
+                    <select id="state">
+                        <option selected disabled>Оберіть...</option>
+                        <option>Київська</option>
+                        <option>Харківська</option>
+                        <option>Одеська</option>
+                        <option>Донецька</option>
+                        <option>Запорізька</option>
+                        <option>Львівська</option>
+                        <option>Тернопільська</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="zip">Індекс</label>
+                    <input type="text" id="zip">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label class="check">
+                    <input type="checkbox" style="width: auto;">
+                    Підтвердити дані
+                </label>
+            </div>
+
+            <button type="submit">Увійти</button>
+        </form>
+    </div>
+
+</body>
+</html>

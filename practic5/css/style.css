@@ -1,0 +1,85 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f8;
+    color: #333;
+}
+
+header {
+    background-color: #263b5e;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background-color: #182942;
+    padding: 15px;
+    text-align: center;
+}
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 10px;
+    }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+main {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px #00000015;
+}
+
+h2 {
+    color: #263b5e;
+}
+
+footer {
+    background-color: #263b5e;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+pre {
+    background-color: #eef1f6;
+    padding: 15px;
+    border-radius: 6px;
+    font-family: monospace;
+    font-size: 16px;
+    line-height: 1.4;
+    overflow-x: auto;
+}
+
+.matrix {
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+    .matrix td {
+        border: 1px solid #263b5e;
+        padding: 12px 18px;
+        text-align: center;
+        min-width: 45px;
+    }
+
+    .matrix tr:nth-child(even) {
+        background-color: #eef1f6;
+    }
